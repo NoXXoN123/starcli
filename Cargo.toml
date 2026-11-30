@@ -1,0 +1,17 @@
+[package]
+name = "starcli"
+version = "0.3.0"
+edition = "2021"
+description = "ASCII starfield network monitor - servers as twinkling stars"
+license = "MIT"
+
+[[bin]]
+name = "starcli"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
